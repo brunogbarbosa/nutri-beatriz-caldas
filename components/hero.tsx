@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One original, unretouched photograph across every viewport.
 const heroPortrait = {
   src: "/images/beatriz-hero.jpg",
-  alt: "Retrato de Beatriz de S. Caldas de trench coat bege, olhando para o lado, em dia de céu azul",
+  alt: "Retrato de Beatriz de S. Caldas sorrindo, de camisa branca, sentada em poltrona verde",
 };
 
 export function Hero() {
